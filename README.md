@@ -2,7 +2,7 @@
 
 Zero-server, zero-wallet-connection browser extension to track prediction market positions, compute **FIFO realized P&L**, win rate, and export **3-Sheet Tax Excel (`.xlsx`)**, **Accountant Printable PDF Reports**, and **Clean CSV** strictly inside your browser memory.
 
-- **1-Click Official Install**: [Install Free on Microsoft Edge Add-ons Store](https://microsoftedge.microsoft.com/addons/detail/polyledger-local-polyma/nodjaelaoajnnmhopocleaiangkabjag)
+- **1-Click Official Install**: [Install Free on Microsoft Edge Add-ons Store](https://microsoftedge.microsoft.com/addons/detail/polyledger-local-polyma/nodjaelaoajnnmhopocleaiangkabjag) | [Install Free on Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/polyledger-local-tax/)
 - **Free EV & Kelly Calculator**: https://yegen0000.github.io/polymarket-ev.html
 - **Lifetime Pro ($19)**: [PolyLedger Local Pro](https://1349040029791.gumroad.com/l/polyledger-local-pro) | **[All 4 LocalCraft Offline Tools Bundle ($19)](https://1349040029791.gumroad.com/l/localcraft-all-access-bundle)**
 - 🌐 **Official Website**: https://yegen0000.github.io/
